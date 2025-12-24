@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "509967690911",
+    "project_id": "gahezha",
+    "storage_bucket": "gahezha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:509967690911:android:160dbf3bf68254299986aa",
+        "android_client_info": {
+          "package_name": "com.gahezha.gahezha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "509967690911-5kds5rakhnvn8u7vk8k3dua7gpa8p57p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gahezha.gahezha",
+            "certificate_hash": "9bdf905b26e94d6c2609e15b3dca176469613dbb"
+          }
+        },
+        {
+          "client_id": "509967690911-pa31i0fvp3nne6ctab46mpgtl6i63al0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwbz5BmUP1oZcc5d1BoAdvzYviVCnE4Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "509967690911-pa31i0fvp3nne6ctab46mpgtl6i63al0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "509967690911-epmet6o2t380kks64aqncal980j8nro0.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.gahezha.gahezha"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
